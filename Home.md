@@ -1,5 +1,5 @@
 ## Etapid
-1. Etapp
+[1. Etapp](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/1.-Etapp)
 2. Etapp
 3. Etapp
 4. Etapp
