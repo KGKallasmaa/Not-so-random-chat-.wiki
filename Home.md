@@ -1,17 +1,17 @@
 ## Etapid
-[1. Etapp](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/1.-Etapp)
+[Etapp 1](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Etapp-1)
 
-2. Etapp
+[Etapp 2](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Etapp-2)
 
-3. Etapp
+[Etapp 3](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Etapp-3)
 
-4. Etapp
+[Etapp 4](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Etapp-4)
 
-5. Etapp
+[Etapp 5](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Etapp-5)
 
-6. Etapp
+[Etapp 6](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Etapp-6)
 
-7. Etapp
+[Etapp 7](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Etapp-7)
 
 ### Meeskonna liikmed
 Fred Kasemaa
