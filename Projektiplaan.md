@@ -6,7 +6,7 @@ kodeerimiskeeled, mida kasutame on: PHP, XHTML, CSS, Javascript ja MySQL.
 
 # Meeskond ja tööjaotus
 
-Iga etapi puhul jaotame ülesanded võrdselt.Alustame ilma liidrita, ülesanded jaotatakse vabatahtlikkuse alusel. Suhtlusvahendina kasutame Discordi, aga vajadusel toimub nädala lõpus füüsiline miiting.
+Iga etapi puhul jaotame ülesanded võrdselt. Alustame ilma liidrita, ülesanded jaotatakse vabatahtlikkuse alusel. Suhtlusvahendina kasutame Discordi, aga vajadusel toimub nädala lõpus füüsiline miiting.
 
 
 # Ajakava
