@@ -10,6 +10,6 @@ kodeerimiskeeled, mida kasutame on: PHP, XHTML, CSS, Javascript ja MySQL.
 
 # Ajakava
 ### 1. Etapp:
-Rakenduse koodirepositooriumi üles seadmine (1p)
-Prototüüp (3p)
-Projektiplaan (5p)
+1. Rakenduse koodirepositooriumi üles seadmine (1p)
+2. Prototüüp (3p)
+3. Projektiplaan (5p)
