@@ -15,9 +15,10 @@ Iga etapi puhul jaotame ülesanded võrdselt. Alustame ilma liidrita, ülesanded
 2. Prototüüp (3p)
 3. Projektiplaan (5p)
 
-### 2. Etapp: paika saab rakenduse skelett ja lihtsam funktsionaalsus
-### 3. Etapp: rakenduse rikastamine keerukamate elementidega I
-### 4. Etapp: rakenduse rikastamine keerukamate elementidega II
+### 2. Etapp: rakenduse skeletti loomine
+1. Rakenduse ülesseadmine testkeskkonda
+### 3. Etapp: funksioonide lisamine I
+### 4. Etapp: funksioonide lisamine II 
 ### 5. Etapp: optimeerimine
 ### 6. Etapp: testimine
 ### 7. Etapp: viimased lihvid
