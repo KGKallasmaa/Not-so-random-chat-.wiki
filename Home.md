@@ -1,8 +1,6 @@
 ## Etapid
 ### [Etapp 1](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Etapp-1)
 
-[Projektiplaan](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Projektiplaan)
-
 ### [Etapp 2](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Etapp-2)
 
 ### [Etapp 3](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Etapp-3)
