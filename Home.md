@@ -1,3 +1,5 @@
+## [Projektiplaan](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Projektiplaan)
+
 ## Etapid
 [Etapp 1](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Etapp-1)
 
