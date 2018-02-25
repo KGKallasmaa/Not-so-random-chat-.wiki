@@ -19,6 +19,10 @@ Punktid kokku: 1(),2(),3(),4(),5(),6(),7()
 
 ### 2. Etapp: rakenduse skeletti loomine (18.03)
 1. Rakenduse ülesseadmine testkeskkonda (5p)
+2. Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
+3. Andmete salvestamine andmebaasi
+4. Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)
+5. Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 
 ### 3. Etapp: funksioonide lisamine I (01.04)
 ### 4. Etapp: funksioonide lisamine II (15.04)
