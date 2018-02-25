@@ -1,1 +1,1 @@
-Sisu tulekul
+[Projektiplaan](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Projektiplaan)
