@@ -1,1 +1,2 @@
 [Projektiplaan](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Projektiplaan)
+[Prototüüp](https://github.com/KGKallasmaa/Not-so-random-chat-/wiki/Protot%C3%BC%C3%BCp)
