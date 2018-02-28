@@ -12,15 +12,15 @@
 * Lemmikud - Siia ilmuvad salvestatud vestluste ajalugu, kõiki vestluseid ei salvestata, ainult neid mida kasutaja soovib
 
 ## Leheküljel navigeerimine
-Avaleht -> Logi sisse; Liitu; TOS; About; Statistika; Vestlus
-Logi sisse -> Avaleht; About; Statistika; TOS; Vestlus
-Liitu -> Avaleht; About; Statistika; TOS; Vestlus
-TOS -> Avaleht; About; Statistika
-About -> Avaleht; Statistika; TOS
-Statistika -> Avaleht; About; TOS
-Vestlus -> Avaleht; Mina; Lemmikud
-Mina -> Avaleht; Lemmikud; Vestlus
-Lemmikud -> Avaleht; Mina; Vestlus
+* Avaleht -> Logi sisse; Liitu; TOS; About; Statistika; Vestlus
+* Logi sisse -> Avaleht; About; Statistika; TOS; Vestlus
+* Liitu -> Avaleht; About; Statistika; TOS; Vestlus
+* TOS -> Avaleht; About; Statistika
+* About -> Avaleht; Statistika; TOS
+* Statistika -> Avaleht; About; TOS
+* Vestlus -> Avaleht; Mina; Lemmikud
+* Mina -> Avaleht; Lemmikud; Vestlus
+* Lemmikud -> Avaleht; Mina; Vestlus
 
 ### See on avaleht ehk landing page
 ![Avaleht](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/Avaleht.png)
