@@ -70,4 +70,5 @@ Kokku = 74.8
 10. Mina kui **registreeritud kasutaja**, soovin üles **vahetada vestluspartnerit**, sest soovin vaid huvitavaid vestlusi.
 11. Mina kui **registreeritud kasutaja**, soovin üles **vestlust salvestada**, sest soovin huvitavat vestlsut ka hiljem lugeda.
 12. Mina kui **registreeritud kasutaja**, soovin **oma kasutajat kustutada**, sest soovin vähendada oma digitaalset jalajälge.
+<br>
 13.Mina kui **registreeritud kasutaja**, soovin **muuta kasutaja seadeid**, sest personaalsemat kasutajakogemust.
