@@ -16,22 +16,48 @@ Punktid kokku: 1(),2(),3(),4(),5(),6(),7()
 2. Prototüüp (3p)
 3. Projektiplaan (5p)
 
-
 ### 2. Etapp: rakenduse skeletti loomine (18.03)
-1. Rakenduse ülesseadmine testkeskkonda (5p)
-2. Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
-3. Andmete salvestamine andmebaasi
-4. Autentimine (Facebook, Google Account)
-5. Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+1. Rakenduse ülesseadmine testkeskkonda 5p
+2. Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna st. millele viidati) 1.2p
+3. Andmete salvestamine andmebaasi 1.2p
+4. Autentimine (Facebook) 4.2p
 
 ### 3. Etapp: funksioonide lisamine I (01.04)
-1. Vestluse funktsionaalsus (Funksioon)
+1. User stories (funksioon) 0p
+2. Vestlus (funksioon) 5p
+3. Veebilehe sisu esitamine kaardil 3.6p
+4. Andmebaasi andmete esitamine 1.2p
+5. Javascriptinga lehel muudatuste tegemine (hobide lisamine)	1.2p
+6. Faililaadimisvorm (avatari lisamine)	1.2
+7. Automaatteavitus(emaili kinnitus)	1.2
 ### 4. Etapp: funksioonide lisamine II (15.04)
-2. Autentimine (ID-kaart, SmartID) 
+1. Mitmekeelne kasutajaliides 3p
+2. SEO 3p
+3. Külastajate statisika kogumine (mitte Google Analytics) 6p
+4. Autentimine (ID kaart) 6p
 ### 5. Etapp: optimeerimine (29.04)
+1. Võrguühenduseta veebiühendus	2.4p
+2. Pangalingi kasutamine 2.4p
 ### 6. Etapp: testimine (13.05)
 1.Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (6p)
 2.Automaattestid (6p)
 3.Jõudlustestid (6p)
 ### 7. Etapp: viimased täiendused (27.05)
+Google analüütika kasutamine 0p
+Küpsiste kasutamise teave 0p
+Efektiivsuse parandamine 0p
 
+#User stories:
+1. Mina kui **registreerimata kasutaja**, soovin **registreerida**, sest soovin personaliseerida inimestega vestelda.
+2. Mina kui **registreerimata kasutaja**, soovin **registreerumata vestelda**, sest soovin lihtsalt vestelda.
+3. Mina kui **registreeritud kasutaja**, soovin **sisse logida**, sest soovin jätkata oma personaliseeritud vestlust.
+4. Mina kui **registreeritud kasutaja**, soovin **valida oma hobisi**, sest soovin vähem juhuslikemaid vestlusi.
+5. Mina kui **registreeritud kasutaja**, soovin üles **laadida oma pilti**, sest soovin jagada vestlejaga oma pilti.
+6. Mina kui **registreeritud kasutaja**, soovin **näha vestluspartneri kaarti**, sest soovin teada saada, kus ta paikneb.
+7. Mina kui **registreerimata kasutaja**,soovin **näha vestluspartneri kaarti**, sest soovin teada saada, kus ta paikneb.
+8. Mina kui **registreeritud kasutaja**, soovin **jagada oma kasutajanime**, sest soovin, et partner teaks, kellega ta vestleb.
+9. Mina kui **registreerimata kasutaja**, soovin üles **vahetada vestluspartnerit**, sest soovin vaid huvitavaid vestlusi.
+10. Mina kui **registreeritud kasutaja**, soovin üles **vahetada vestluspartnerit**, sest soovin vaid huvitavaid vestlusi.
+11. Mina kui **registreeritud kasutaja**, soovin üles **vestlust salvestada**, sest soovin huvitavat vestlsut ka hiljem lugeda.
+12. Mina kui **registreeritud kasutaja**, soovin **oma kasutajat kustutada**, sest soovin vähendada oma digitaalset jalajälge.
+13.Mina kui **registreeritud kasutaja**, soovin **muuta kasutaja seadeid**, sest personaalsemat kasutajakogemust.
