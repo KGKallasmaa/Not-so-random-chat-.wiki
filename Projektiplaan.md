@@ -28,7 +28,7 @@ Kokku = 74.8
 
 ### 2. Etapp: rakenduse skeletti loomine (18.03)
 1. Rakenduse ülesseadmine testkeskkonda 5p
-2. Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna st. millele viidati) 1.2p
+2. Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna st. millele viidati) 1.2p <br>
 3. Andmete salvestamine andmebaasi 1.2p
 4. Autentimine (Facebook) 4.2p
 
@@ -49,13 +49,13 @@ Kokku = 74.8
 1. Võrguühenduseta veebiühendus	2.4p
 2. Pangalingi kasutamine 2.4p
 ### 6. Etapp: testimine (13.05)
-1.Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (6p)
+1.Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (6p) <br>
 2.Automaattestid (6p)
 3.Jõudlustestid (6p)
 ### 7. Etapp: viimased täiendused (27.05)
-Google analüütika kasutamine 0p
-Küpsiste kasutamise teave 0p
-Efektiivsuse parandamine 0p
+1.Google analüütika kasutamine 0p
+2.Küpsiste kasutamise teave 0p
+3.Efektiivsuse parandamine 0p
 
 #User stories:
 1. Mina kui **registreerimata kasutaja**, soovin **registreerida**, sest soovin personaliseerida inimestega vestelda.
