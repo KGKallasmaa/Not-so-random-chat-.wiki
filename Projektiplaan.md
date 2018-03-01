@@ -8,7 +8,16 @@ kodeerimiskeeled, mida kasutame on: PHP, XHTML, CSS, Javascript ja MySQL.
 
 Iga etapi puhul jaotame ülesanded võrdselt. Alustame ilma liidrita, ülesanded jaotatakse vabatahtlikkuse alusel. Suhtlusvahendina kasutame Discordi, aga vajadusel toimub nädala lõpus füüsiline miiting.
 
-Punktid kokku: 1(),2(),3(),4(),5(),6(),7()
+
+Punktid kokku:
+1. etapp 9p
+2. etapp 11.p
+3. etapp 13.4p
+4. etapp 18p
+5. etapp 4.8p
+6. etapp 18p
+7. etapp 0p
+Kokku = 74.8
 
 # Ajakava
 ### 1. Etapp: ettevalmistused (04.03)
