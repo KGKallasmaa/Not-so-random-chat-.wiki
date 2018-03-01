@@ -17,6 +17,7 @@ Punktid kokku:
 5. etapp 4.8p
 6. etapp 18p
 7. etapp 0p
+<br>
 Kokku = 74.8
 
 # Ajakava
