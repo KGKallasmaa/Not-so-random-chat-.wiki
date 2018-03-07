@@ -26,25 +26,25 @@
 ![Avaleht](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/prototype/Avaleht.png)
 
 ### Login screen
-![Logi sisse](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/Logi%20sisse.png)
+![Logi sisse](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/prototype/Logi%20sisse.png)
 
 ### Sign up leht
-![Liitu](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/Liitu.png)
+![Liitu](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/prototype/Liitu.png)
 
 ### TOS leht
-![Kasutaja tingimused](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/Kasutajatingimused.png)
+![Kasutaja tingimused](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/prototype/Kasutajatingimused.png)
 
 ### About leht
-![About](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/About.png)
+![About](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/prototype/About.png)
 
 ### Lehekülg statistika jaoks
-![Statistika](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/Statistika.png)
+![Statistika](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/prototype/Statistika.png)
 
 ### Põhiline funtsionaalsus leht, vestluse leht
-![Chat](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/Chat.png)
+![Chat](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/prototype/Chat.png)
 
 ### Salvestatud vestluste ajalugu
-![Lemmikud](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/Lemmikud.png)
+![Lemmikud](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/prototype/Lemmikud.png)
 
 ### Kasutaja seadete/eelistuste leht
-![Mina](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/Mina.png)
+![Mina](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/prototype/Mina.png)
