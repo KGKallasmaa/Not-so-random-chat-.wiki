@@ -23,7 +23,7 @@
 * Lemmikud -> Avaleht; Mina; Vestlus
 
 ### See on avaleht ehk landing page
-![Avaleht](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/Avaleht.png)
+![Avaleht](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/prototype/Avaleht.png)
 
 ### Login screen
 ![Logi sisse](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/Logi%20sisse.png)
