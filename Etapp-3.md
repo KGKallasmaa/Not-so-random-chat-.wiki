@@ -1,5 +1,6 @@
 Andmete salvestamine andmebaasi (1p + 0,2p)<br>
+Sisse logimine (1p + 0,2p)<br>
 Autoriseerimine (Facebook) (3p + 1p) <br>
-Pool funksionaalsust (2,5p )<br>
+Veebilehel sisu esitamine kaardil (3p +1)<br>
 
-Kokku 7,7p
+Kokku 10,4p
