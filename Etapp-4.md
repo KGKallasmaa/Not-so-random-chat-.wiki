@@ -9,6 +9,9 @@ Selleks etapiks sai tehtud:
 <br>
 5. interaktiivne ehk rakendusesisene abiinfo (1p)
 <br>
-Kokku punkte 6+6+1+1+1 = 15
+6. Andmete surumine (3p)
+<br>
+7.Faililaadimise vorm (1p)
+Kokku punkte 6+6+1+1+1+3+1 = 19
 
 Koodi link = 
