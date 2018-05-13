@@ -66,9 +66,9 @@ Kokku = 74.8
 6. Mina kui **registreeritud kasutaja**, soovin **näha vestluspartneri kaarti**, sest soovin teada saada, kus ta paikneb.
 7. Mina kui **registreerimata kasutaja**,soovin **näha vestluspartneri kaarti**, sest soovin teada saada, kus ta paikneb.
 8. Mina kui **registreeritud kasutaja**, soovin **jagada oma kasutajanime**, sest soovin, et partner teaks, kellega ta vestleb.
-9. Mina kui **registreerimata kasutaja**, soovin üles **vahetada vestluspartnerit**, sest soovin vaid huvitavaid vestlusi.
-10. Mina kui **registreeritud kasutaja**, soovin üles **vahetada vestluspartnerit**, sest soovin vaid huvitavaid vestlusi.
-11. Mina kui **registreeritud kasutaja**, soovin üles **vestlust salvestada**, sest soovin huvitavat vestlsut ka hiljem lugeda.
+9. Mina kui **registreerimata kasutaja**, soovin **vahetada vestluspartnerit**, sest soovin vaid huvitavaid vestlusi.
+10. Mina kui **registreeritud kasutaja**, soovin **vahetada vestluspartnerit**, sest soovin vaid huvitavaid vestlusi.
+11. Mina kui **registreeritud kasutaja**, soovin **vestlust salvestada**, sest soovin huvitavat vestlsut ka hiljem lugeda.
 12. Mina kui **registreeritud kasutaja**, soovin **oma kasutajat kustutada**, sest soovin vähendada oma digitaalset jalajälge.
 <br>
 13.Mina kui **registreeritud kasutaja**, soovin **muuta kasutaja seadeid**, sest personaalsemat kasutajakogemust.
