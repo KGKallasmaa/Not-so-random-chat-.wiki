@@ -1,3 +1,7 @@
+Selleks etapiks saime tehtud:
+1. Jõudlustestid (6p)
+
+
 ![VUs Graph](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/images/Graph.PNG)
 
 ![URL load time graph](https://github.com/KGKallasmaa/Not-so-random-chat-/blob/master/images/URL%20Load%20time%20chart.PNG)
